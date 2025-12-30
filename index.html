@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
 </head>
 <style>
 body{
@@ -16,34 +17,28 @@ button{
 }
 </style>
 <body>
-    <div>
-        <input type="text" id="userName">
-        <br>
-        <b id="usernameError"></b>
-        <br>
-        <input type="text" id="email">
-        <br>
-            <b id="emailError"></b>
-        <br>
-        
-        <input type="number" id="age">
-        <br>
-            <b id="ageError"></b>
-            <br>
-            <input type="text" id="password">
-        <br>
-            <b id="passwordError"></b>
-            <br>
-        <input type="number" id="contactno">
-        <br>
-            <b id="contactnoError"></b>
-            <br>
-        <input type="text" readonly placeholder="fill data and generate cnic" id="cnicNo">
-        <br>
-        <br>
-        <button onclick="submit()">Submit</button>
-        <br>
-    </div>
+<h1 class="title">CNIC Generator</h1>
+<div class="container">
+    <input type="text" id="userName" placeholder="Enter Username">
+    <b id="usernameError" class="error"></b>
+
+    <input type="text" id="email" placeholder="Enter Email">
+    <b id="emailError" class="error"></b>
+
+    <input type="number" id="age" placeholder="Enter Age">
+    <b id="ageError" class="error"></b>
+
+    <input type="password" id="password" placeholder="Enter Password">
+    <b id="passwordError" class="error"></b>
+
+    <input type="number" id="contactno" placeholder="Enter Contact Number">
+    <b id="contactnoError" class="error"></b>
+
+    <input type="text" readonly id="cnicNo" placeholder="Generated CNIC Will Appear Here">
+
+    <button onclick="submit()" class="submit">Generate CNIC</button>
+</div>
+
 
     <script src="app.js"></script>
 </body>
